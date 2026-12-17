@@ -12,6 +12,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ak/government
   district: '34'
+  end_date: 2027-01-18
 offices:
 - classification: capitol
   address: State Capitol Room 405, 120 4th St., Juneau, AK 99801
@@ -24,11 +25,13 @@ links:
 - url: https://www.akleg.gov/basis/Member/Detail/34?code=tmz
 other_names:
 - name: F. Tomaszewski
+- name: F.J. Tomaszewski
 - name: Tomaszewski, F.
 ids:
   facebook: RepTomaszewski
 sources:
 - url: https://ballotpedia.org/Frank_Tomaszewski
+- url: https://en.wikipedia.org/wiki/Frank_Tomaszewski
 - url: https://www.akleg.gov/basis/mbr_info.asp?session=33
   note: member list page
 - url: https://www.akleg.gov/basis/Member/Detail/33?code=TMZ

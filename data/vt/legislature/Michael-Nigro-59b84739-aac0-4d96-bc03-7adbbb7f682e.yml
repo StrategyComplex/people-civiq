@@ -16,18 +16,12 @@ roles:
   end_date: 2023-01-03
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:vt/government
-  district: Bennington-5
-- end_date: 2023-01-04
-  type: lower
-  jurisdiction: ocd-jurisdiction/country:us/state:vt/government
   district: Bennington-2-2
 offices:
 - classification: capitol
   address: Vermont State House 115 State St., Montpelier, VT 05633
   voice: 802-828-2228
 links:
-- url: https://legislature.vermont.gov/Documents/SmallMaps/BEN-2-2.pdf
-  note: district map
 - url: https://legislature.vermont.gov/people/single/2022/34714
 - url: https://legislature.vermont.gov/people/single/2026/34714
 other_names:

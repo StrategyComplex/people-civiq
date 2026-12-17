@@ -16,10 +16,6 @@ roles:
   end_date: 2023-01-03
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:vt/government
-  district: Chittenden-22
-- end_date: 2023-01-04
-  type: lower
-  jurisdiction: ocd-jurisdiction/country:us/state:vt/government
   district: Chittenden-8-2
 offices:
 - classification: capitol
@@ -29,8 +25,6 @@ links:
 - url: https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-22.pdf
   note: district map
 - url: https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Washington-2.pdf
-  note: district map
-- url: https://legislature.vermont.gov/Documents/SmallMaps/CHI-8-2.pdf
   note: district map
 - url: https://legislature.vermont.gov/people/single/2022/34708
 - url: https://legislature.vermont.gov/people/single/2024/30970

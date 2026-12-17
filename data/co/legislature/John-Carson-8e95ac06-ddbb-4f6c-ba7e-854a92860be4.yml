@@ -4,11 +4,11 @@ given_name: John
 family_name: Carson
 gender: Male
 email: john.carson.senate@coleg.gov
-image: https://i0.wp.com/coloradocommunitymedia.com/wp-content/uploads/2024/06/DCO-0613-Commissioner-D3-race-2.jpg?w=768&ssl=1
 party:
 - name: Republican
 roles:
 - start_date: 2025-01-10
+  end_date: 2027-01-10
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:co/government
   district: '30'

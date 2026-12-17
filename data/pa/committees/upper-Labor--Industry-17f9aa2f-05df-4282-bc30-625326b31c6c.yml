@@ -14,9 +14,7 @@ sources:
 links:
 - url: https://www.legis.state.pa.us/cfdocs/CteeInfo/index.cfm?Code=13&CteeBody=S
 - url: https://www.legis.state.pa.us/cfdocs/CteeInfo/index.cfm?Code=13&CteeBody=S&SessYear=2021
-  note: homepage
 - url: https://www.legis.state.pa.us/cfdocs/CteeInfo/index.cfm?Code=13&CteeBody=S&SessYear=2023
-  note: homepage
 - url: https://www.palegis.us/senate/committees/13/labor-and-industry
 members:
 - name: Devlin Robinson

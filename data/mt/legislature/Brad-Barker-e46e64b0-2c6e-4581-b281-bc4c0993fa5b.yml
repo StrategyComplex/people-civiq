@@ -4,6 +4,7 @@ given_name: Brad
 family_name: Barker
 gender: Male
 email: brad.barker@legmt.gov
+image: https://www.legmt.gov/wp-content/uploads/sites/3/2025/03/1300-400x500.jpg
 party:
 - name: Republican
 roles:
@@ -31,7 +32,6 @@ offices:
 links:
 - url: https://leg.mt.gov/legislator-information/roster/individual/7618
 - url: https://legislators.legmt.gov/#/legislator/83
-- url: https://mtgop.org/leaders/brad-barker/
 - url: https://www.legmt.gov/legislators/1300/
 other_names:
 - name: B. Barker

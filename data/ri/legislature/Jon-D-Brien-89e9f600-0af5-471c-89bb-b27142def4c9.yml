@@ -10,6 +10,7 @@ party:
 - name: Independent
 roles:
 - start_date: 2023-01-03
+  end_date: 2027-01-04
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ri/government
   district: '49'
@@ -23,7 +24,6 @@ offices:
 links:
 - url: https://www.rilegislature.gov/representatives/brien/Pages/biography.aspx
 - url: https://www.rilegislature.gov/representatives/brien/Pages/Biography.aspx
-- url: https://www.rilegislature.gov/representatives/brienj/Pages/biography.aspx
 other_names:
 - name: Brien, J.
 - name: J. Brien

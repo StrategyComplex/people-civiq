@@ -4,7 +4,6 @@ given_name: Penny
 family_name: Demar
 gender: Male
 email: ademar@leg.state.vt.us
-image: https://legislature.vermont.gov/Documents/Legislators/Demar,Allen.jpg
 party:
 - name: Republican
 roles:
@@ -25,6 +24,7 @@ links:
 other_names:
 - name: A.R. Demar
 - name: Allen "Penny" Demar
+- name: Allen Demar
 - name: Allen R. Demar
 - name: Demar, P.
 - name: P. Demar

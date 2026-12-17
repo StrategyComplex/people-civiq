@@ -5,6 +5,7 @@ family_name: Moon
 birth_date: 1958-12-31
 gender: Male
 email: mike.moon@senate.mo.gov
+image: https://www.senate.mo.gov/WebPhotos/SenatorPortraits/Moon29.jpg
 party:
 - name: Republican
 roles:
@@ -23,8 +24,6 @@ offices:
   voice: 573-751-1480
 links:
 - url: https://www.house.mo.gov/MemberDetails.aspx?district=157
-- url: https://www.senate.mo.gov/mem29
-- url: https://www.senate.mo.gov/Senators/Member/29
 - url: https://www.senate.mo.gov/Senators/Member?id=19
 other_names:
 - name: M. Moon

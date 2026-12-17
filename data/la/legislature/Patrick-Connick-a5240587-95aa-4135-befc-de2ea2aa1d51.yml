@@ -4,7 +4,6 @@ given_name: Patrick
 family_name: Connick
 gender: Male
 email: connickp@legis.la.gov
-image: https://senate.la.gov/SenatorPics/Sen8.jpg
 party:
 - name: Republican
 roles:
@@ -12,11 +11,6 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:la/government
   district: '8'
-- end_date: 2020-01-13
-  type: upper
-  jurisdiction: ocd-jurisdiction/country:us/state:la/government
-  district: '8'
-  start_date: 2020-01-13
 - end_date: 2020-01-13
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:la/government

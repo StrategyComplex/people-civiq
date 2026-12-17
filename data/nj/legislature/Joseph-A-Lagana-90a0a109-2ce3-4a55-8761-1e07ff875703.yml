@@ -5,7 +5,6 @@ family_name: Lagana
 birth_date: 1978-12-15
 gender: Male
 email: senlagana@njleg.org
-image: https://www.njleg.state.nj.us/members/memberphotos/lagana_joseph_2020.jpg
 party:
 - name: Democratic
 roles:
@@ -13,11 +12,6 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:nj/government
   district: '38'
-- end_date: 2018-04-11
-  type: upper
-  jurisdiction: ocd-jurisdiction/country:us/state:nj/government
-  district: '38'
-  start_date: 2018-04-12
 - start_date: 2014-01-01
   end_date: 2017-12-31
   type: lower
@@ -32,7 +26,6 @@ offices:
   voice: 201-576-9199
 links:
 - url: https://www.njleg.state.nj.us/legislative-roster/411/senator-lagana
-- url: https://www.njleg.state.nj.us/members/bio.asp?Leg=411
 - url: https://www.njsendems.org/senators/joseph-lagana/
 other_names:
 - name: J. Lagana

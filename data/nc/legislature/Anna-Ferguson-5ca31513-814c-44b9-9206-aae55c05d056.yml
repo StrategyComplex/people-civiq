@@ -4,10 +4,12 @@ given_name: Anna
 family_name: Ferguson
 gender: Female
 email: anna.ferguson@ncleg.gov
+image: https://www.ncleg.gov/Members/MemberImage/H/1003/Low
 party:
 - name: Republican
 roles:
 - start_date: 2026-04-16
+  end_date: 2026-12-31
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nc/government
   district: '119'

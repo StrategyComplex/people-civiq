@@ -12,7 +12,6 @@ sources:
 links:
 - url: https://arkleg.state.ar.us/Committees/Detail?code=470
 - url: https://senate.arkansas.gov/senators/committees/committee-detail/?code=470
-  note: homepage
 - url: https://www.arkleg.state.ar.us/Committees/Detail?code=470&ddBienniumSession=2023%2F2024F
 - url: https://www.arkleg.state.ar.us/Committees/Detail?code=470&ddBienniumSession=2023%2F2024S2
 members:
@@ -25,15 +24,14 @@ members:
 - name: Greg Leding
   role: member
   person_id: ocd-person/afd73d93-f65e-480d-ba40-3bc65f4fe95b
+- name: Harrell Wilson
+  role: member
 - name: Jamie Scott
   role: member
   person_id: ocd-person/71affd8a-77ef-45b1-96ab-c5724f34dfa5
 - name: Jimmy Hickey
   role: member
   person_id: ocd-person/c083823a-b0f6-43dd-87b9-f1f398b84a00
-- name: Jonathan Dismang
-  role: member
-  person_id: ocd-person/75b8a2ef-c463-4317-ba03-a368a2f203f2
 - name: Steve Crowell
   role: member
   person_id: ocd-person/33b10c1d-6f19-44fe-83e7-827fdb1c4e78

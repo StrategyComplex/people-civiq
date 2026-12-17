@@ -17,10 +17,6 @@ roles:
   end_date: 2023-01-08
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
-  district: '21'
-- end_date: 2023-01-09
-  type: upper
-  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
   district: '20'
 offices:
 - classification: capitol
@@ -62,6 +58,7 @@ other_identifiers:
 sources:
 - url: https://arkleg.state.ar.us/Legislators/Detail?member=B.+Johnson
 - url: https://ballotpedia.org/Blake_Johnson
+- url: https://ballotpedia.org/Blake_Johnson_(Arkansas)
 - url: https://en.wikipedia.org/wiki/Blake_Johnson_(Arkansas_politician)
 - url: https://justfacts.votesmart.org/candidate/biography/136741/blake-johnson
 - url: https://senate.arkansas.gov/senators/509

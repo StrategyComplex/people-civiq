@@ -5,6 +5,7 @@ family_name: "Gonz\xE1lez Costa"
 birth_date: 1983-05-03
 gender: Male
 email: adgonzalez@senado.pr.gov
+image: https://senado.pr.gov/images/senadores/Adrin-Gonzlez-Costa.jpg
 party:
 - name: "Partido Independentista Puertorrique\xF1o"
 roles:
@@ -18,7 +19,6 @@ offices:
   voice: 787-724-2030
 links:
 - url: https://www.senado.pr.gov/adrian-gonzalez-costa
-- url: https://www.senado.pr.gov/senators/adri%C3%A1n-gonz%C3%A1lez-costa
 other_names:
 - name: "A. Gonz\xE1lez Costa"
 - name: "Gonz\xE1lez Costa, A."

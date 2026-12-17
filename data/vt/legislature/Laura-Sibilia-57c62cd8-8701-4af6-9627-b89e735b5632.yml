@@ -16,10 +16,6 @@ roles:
   end_date: 2023-01-03
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:vt/government
-  district: Windham-2
-- end_date: 2023-01-04
-  type: lower
-  jurisdiction: ocd-jurisdiction/country:us/state:vt/government
   district: Windham-Bennington
 offices:
 - classification: capitol
@@ -30,8 +26,6 @@ offices:
   voice: 802-384-0233
 links:
 - url: https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-2.pdf
-  note: district map
-- url: https://legislature.vermont.gov/Documents/SmallMaps/WDH-BEN.pdf
   note: district map
 - url: https://legislature.vermont.gov/people/single/2020/24023
 - url: https://legislature.vermont.gov/people/single/2022/24023

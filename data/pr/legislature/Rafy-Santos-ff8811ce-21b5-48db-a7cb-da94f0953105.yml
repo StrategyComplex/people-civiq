@@ -4,6 +4,7 @@ given_name: Rafy
 family_name: Santos
 gender: Male
 email: rasantos@senado.pr.gov
+image: https://senado.pr.gov/images/senadores/ec55e22e-5997-400e-9dd3-06679b05264f.jpg
 party:
 - name: Partido Nuevo Progresista
 roles:
@@ -17,7 +18,6 @@ offices:
   voice: 787-724-2030
 links:
 - url: https://www.senado.pr.gov/rafael-santos-ortiz
-- url: https://www.senado.pr.gov/senators/rafael-santos-ortiz
 other_names:
 - name: R. Santos
 - name: Santos, R.

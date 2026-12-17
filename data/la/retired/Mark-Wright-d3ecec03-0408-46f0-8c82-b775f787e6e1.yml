@@ -1,0 +1,39 @@
+id: ocd-person/d3ecec03-0408-46f0-8c82-b775f787e6e1
+name: Mark Wright
+given_name: Mark
+family_name: Wright
+gender: Male
+email: wrightm@legis.la.gov
+party:
+- name: Republican
+roles:
+- start_date: 2017-11-18
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:la/government
+  district: '77'
+  end_date: 2026-09-07
+offices: []
+links:
+- url: https://house.louisiana.gov/H_Reps/members.aspx?ID=77
+  note: homepage
+- url: https://house.louisiana.gov/H_Reps/members?ID=77
+other_names:
+- name: M. Wright
+- name: M.A. Wright
+- name: Wright, M.
+other_identifiers:
+- scheme: legacy_openstates
+  identifier: LAL000957
+sources:
+- url: https://ballotpedia.org/Mark_Wright_(Louisiana)
+- url: https://en.wikipedia.org/wiki/Mark_Wright_(Louisiana_politician)
+- url: https://house.louisiana.gov/H_Reps/H_Reps_FullInfo
+- url: https://house.louisiana.gov/H_Reps/members.aspx?ID=77
+- url: https://house.louisiana.gov/H_Reps/members?ID=77
+- url: https://justfacts.votesmart.org/candidate/biography/176600/mark-wright
+- url: https://www.linkedin.com/in/mark-wright-3754a710
+extras:
+  legislative assistant: Anecia Kenley
+  representing parishes:
+  - St. Tammany
+  education: Xavier University, B.A.; University of Dallas, MP/M.B.A.

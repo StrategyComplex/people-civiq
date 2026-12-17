@@ -40,9 +40,6 @@ members:
 - name: Dave Wallace
   role: ex officio
   person_id: ocd-person/f009d442-b840-4308-b48e-f38591e5d0d4
-- name: Denise Garner
-  role: ex officio
-  person_id: ocd-person/e8e66020-d749-42e0-9e4e-35962d7f31f4
 - name: Fran Cavenaugh
   role: ex officio
   person_id: ocd-person/f3fd86cb-bfa0-47e0-8318-d53b2958c19c
@@ -64,9 +61,6 @@ members:
 - name: Jimmy Gazaway
   role: ex officio
   person_id: ocd-person/5b260e70-f46b-4d1f-83d9-bd242c11a645
-- name: Jonathan Dismang
-  role: ex officio
-  person_id: ocd-person/75b8a2ef-c463-4317-ba03-a368a2f203f2
 - name: Lane Jean
   role: ex officio
   person_id: ocd-person/e04b2e49-1a8c-46e5-b9fc-c23d35e10393

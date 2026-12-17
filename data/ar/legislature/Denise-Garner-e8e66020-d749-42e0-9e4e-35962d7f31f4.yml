@@ -13,13 +13,10 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
   district: '20'
+  end_date: 2027-01-11
 - start_date: 2019-01-14
   end_date: 2023-01-08
   type: lower
-  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
-  district: '20'
-- type: lower
-  end_date: 2023-01-09
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
   district: '84'
 offices:
@@ -57,6 +54,7 @@ sources:
 - url: https://arkleg.state.ar.us/Legislators/Detail?member=D.+Garner
 - url: https://ballotpedia.org/Denise_Garner
 - url: https://en.wikipedia.org/wiki/Denise_Garner
+- url: https://justfacts.votesmart.org/candidate/biography/178584/denise-garner
 - url: https://www.arkansashouse.org/district/20
 - url: https://www.arkleg.state.ar.us/Legislators/Detail?member=D.+Garner
 - url: https://www.arkleg.state.ar.us/Legislators/Detail?member=D.+Garner&ddBienniumSession=2019%2F2020F

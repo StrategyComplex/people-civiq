@@ -38,9 +38,9 @@ members:
 - name: Bill Magnarelli
   role: member
   person_id: ocd-person/0507a521-7806-4d5c-ac7d-e50599bb32a6
-- name: Brian Miller
+- name: Brian Maher
   role: member
-  person_id: ocd-person/ad93da57-8a9a-4dc0-bc2c-2488c0331d16
+  person_id: ocd-person/2830bc0a-4507-4710-8c4f-17b3ac5d414b
 - name: Chantel Jackson
   role: member
   person_id: ocd-person/2a9ffeeb-e46e-4d98-8376-b07310112672
@@ -83,9 +83,6 @@ members:
 - name: Mike Reilly
   role: member
   person_id: ocd-person/f827b8b8-7aa1-4b7b-b40e-d7af0f40d5eb
-- name: Nader Sayegh
-  role: member
-  person_id: ocd-person/12dbcb73-95de-4067-8e68-7d7af51eac55
 - name: Phil Ramos
   role: member
   person_id: ocd-person/efcd9b6f-4657-41aa-94a1-9b048c7043cf

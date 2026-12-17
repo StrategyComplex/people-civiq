@@ -4,7 +4,6 @@ given_name: Joe
 family_name: Bouie
 gender: Male
 email: bouiej@legis.la.gov
-image: https://senate.la.gov/SenatorPics/Sen3.jpg
 party:
 - name: Democratic
 roles:
@@ -13,11 +12,6 @@ roles:
   jurisdiction: ocd-jurisdiction/country:us/state:la/government
   district: '3'
   end_date: 2026-01-28
-- end_date: 2020-01-13
-  type: upper
-  jurisdiction: ocd-jurisdiction/country:us/state:la/government
-  district: '3'
-  start_date: 2020-01-13
 - end_date: 2020-01-13
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:la/government

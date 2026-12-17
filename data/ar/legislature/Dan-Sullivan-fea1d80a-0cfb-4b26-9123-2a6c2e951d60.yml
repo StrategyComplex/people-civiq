@@ -13,11 +13,6 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
   district: '20'
-- end_date: 2021-01-10
-  type: upper
-  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
-  district: '20'
-  start_date: 2023-01-09
 - start_date: 2021-01-11
   end_date: 2023-01-08
   type: upper
@@ -71,6 +66,7 @@ other_identifiers:
 sources:
 - url: https://arkleg.state.ar.us/Legislators/Detail?member=D.+Sullivan
 - url: https://ballotpedia.org/Dan_Sullivan_(Arkansas)
+- url: https://en.wikipedia.org/wiki/Dan_Sullivan_(Arkansas_politician)
 - url: https://justfacts.votesmart.org/candidate/biography/145172/dan-sullivan
 - url: https://senate.arkansas.gov/senators/581
 - url: https://senate.arkansas.gov/senators/dan-sullivan

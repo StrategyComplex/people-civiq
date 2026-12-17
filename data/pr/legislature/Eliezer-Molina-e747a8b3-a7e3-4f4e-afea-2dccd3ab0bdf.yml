@@ -5,6 +5,7 @@ family_name: Molina
 birth_date: 1980-09-02
 gender: Male
 email: emolina@senado.pr.gov
+image: https://senado.pr.gov/images/senadores/Eliezer-Molina3086.jpg
 party:
 - name: Independent
 roles:
@@ -18,7 +19,6 @@ offices:
   voice: 787-724-2030
 links:
 - url: https://www.senado.pr.gov/hon-eliezer-molina-p%C3%A9rez
-- url: https://www.senado.pr.gov/senators/hon-eliezer-molina-p%C3%A9rez
 other_names:
 - name: E. Molina
 - name: Molina, E.

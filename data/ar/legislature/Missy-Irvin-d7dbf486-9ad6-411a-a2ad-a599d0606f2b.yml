@@ -17,16 +17,12 @@ roles:
   end_date: 2023-01-08
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
-  district: '24'
+  district: '18'
 - start_date: 2011-01-10
   end_date: 2013-01-13
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
-  district: '24'
-- end_date: 2023-01-09
-  type: upper
-  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
-  district: '18'
+  district: '10'
 offices:
 - classification: capitol
   address: State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201
@@ -48,8 +44,6 @@ links:
 - url: https://www.arkleg.state.ar.us/Legislators/Detail?member=Irvin&ddBienniumSession=2019%2F2020F
 - url: https://www.arkleg.state.ar.us/Legislators/Detail?member=Irvin&ddBienniumSession=2021%2F2021R
 - url: https://www.arkleg.state.ar.us/Legislators/Document?id=&filename=Senator+Irvin+-+Senate+Bio.pdf&source=Member+Profiles&ddBienniumSession=2021
-- url: https://www.senatorirvin.com
-  note: Campaign Website
 other_names:
 - name: Irvin
 - name: Irvin, M.
