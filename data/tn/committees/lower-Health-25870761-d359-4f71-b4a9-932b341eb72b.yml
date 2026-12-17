@@ -28,9 +28,6 @@ members:
 - name: Brock Martin
   role: member
   person_id: ocd-person/de8e2d6f-efd8-45f5-b261-5963db78b909
-- name: Caleb Hemmer
-  role: member
-  person_id: ocd-person/625050ba-cb23-4c09-b62b-818e544d987d
 - name: Doc Kumar
   role: member
   person_id: ocd-person/57b51b23-1a38-47dd-bd4f-49954df01971
@@ -46,9 +43,6 @@ members:
 - name: John Clemmons
   role: member
   person_id: ocd-person/87464fca-8690-4e1e-a7aa-499008a9c0b1
-- name: John Gillespie
-  role: member
-  person_id: ocd-person/927edca0-8b67-40c6-b786-4cbfac5b344f
 - name: Kip Capley
   role: member
   person_id: ocd-person/1ea53db6-5fee-4603-9f8e-fd63694b45fa
@@ -64,9 +58,6 @@ members:
 - name: Ron Gant
   role: member
   person_id: ocd-person/e7a2a416-0d33-4d78-8ee5-cf79628df4bd
-- name: Ron Travis
-  role: member
-  person_id: ocd-person/7429d345-6ad7-421c-936b-3ef9755c6d1f
 - name: Ryan Williams
   role: member
   person_id: ocd-person/df3f9935-b7e2-4f76-a461-115487c57721

@@ -17,10 +17,6 @@ roles:
   end_date: 2020-12-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
-  district: '126'
-- end_date: 2020-12-02
-  type: lower
-  jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '34'
 offices:
 - classification: capitol
@@ -29,7 +25,6 @@ offices:
 links:
 - url: https://legislature.maine.gov/house/house/MemberProfiles/Details/68
   note: homepage
-- url: https://www.maine.gov/legis/house/hsebios/gattam.htm
 other_names:
 - name: A.M. Gattine
 - name: Andrew M. Gattine

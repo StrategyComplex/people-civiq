@@ -5,6 +5,7 @@ family_name: "\xC1lvarez Conde"
 birth_date: 1986-09-08
 gender: Female
 email: aalvarez@senado.pr.gov
+image: https://senado.pr.gov/images/senadores/Ada-Alvarez-Conde.jpg
 party:
 - name: "Partido Popular Democr\xE1tico"
 roles:
@@ -18,7 +19,6 @@ offices:
   voice: 787-724-2030
 links:
 - url: https://www.senado.pr.gov/hon-ada-m-%C3%A1lvarez-conde
-- url: https://www.senado.pr.gov/senators/hon-ada-m-%C3%A1lvarez-conde
 other_names:
 - name: "A. \xC1lvarez Conde"
 - name: "A.M. \xC1lvarez Conde"

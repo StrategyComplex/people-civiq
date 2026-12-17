@@ -14,9 +14,7 @@ sources:
 links:
 - url: https://www.legis.state.pa.us/cfdocs/CteeInfo/index.cfm?Code=28&CteeBody=H
 - url: https://www.legis.state.pa.us/cfdocs/CteeInfo/index.cfm?Code=28&CteeBody=H&SessYear=2021
-  note: homepage
 - url: https://www.legis.state.pa.us/cfdocs/CteeInfo/index.cfm?Code=28&CteeBody=H&SessYear=2023
-  note: homepage
 - url: https://www.palegis.us/house/committees/28/liquor-control
 members:
 - name: Dan Deasy

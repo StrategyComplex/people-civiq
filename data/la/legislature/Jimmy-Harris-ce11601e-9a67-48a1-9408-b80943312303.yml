@@ -4,7 +4,6 @@ given_name: Jimmy
 family_name: Harris
 gender: Male
 email: harrisj@legis.la.gov
-image: https://senate.la.gov/SenatorPics/Sen4.jpg
 party:
 - name: Democratic
 roles:
@@ -12,11 +11,6 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:la/government
   district: '4'
-- end_date: 2020-01-13
-  type: upper
-  jurisdiction: ocd-jurisdiction/country:us/state:la/government
-  district: '4'
-  start_date: 2020-01-13
 - start_date: 2016-01-11
   end_date: 2020-01-13
   type: lower

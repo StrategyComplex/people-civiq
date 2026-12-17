@@ -22,7 +22,7 @@ members:
   role: vice chair
   person_id: ocd-person/6b644492-bb54-496c-8ad3-22ec002056d4
 - name: Laura Hall
-  role: ranking democratic member
+  role: ranking member
   person_id: ocd-person/9314859d-000f-447c-9aa7-4993b13e8010
 - name: A.J. McCampbell
   role: member
@@ -36,9 +36,6 @@ members:
 - name: Bill Lamb
   role: member
   person_id: ocd-person/f470053d-6f95-4ed1-b641-5d0e7b236ed5
-- name: Brett Easterbrook
-  role: member
-  person_id: ocd-person/def57a9e-a907-4e62-b990-41dc19661c06
 - name: Bubba Underwood
   role: member
   person_id: ocd-person/3828d8e6-1f22-4cb1-be51-b3d3a0c36b98

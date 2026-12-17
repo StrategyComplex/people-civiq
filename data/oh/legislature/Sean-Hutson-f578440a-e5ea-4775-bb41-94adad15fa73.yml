@@ -1,0 +1,28 @@
+id: ocd-person/f578440a-e5ea-4775-bb41-94adad15fa73
+name: Sean Hutson
+given_name: Sean
+family_name: Hutson
+gender: Male
+email: rep66@ohiohouse.gov
+image: https://ohiohouse.gov/assets/people/headshots/medium/3053.jpg
+party:
+- name: Republican
+roles:
+- start_date: 2026-09-30
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '66'
+offices:
+- classification: capitol
+  address: 77 S. High St. 10th Floor, Columbus, OH 43215
+links:
+- url: https://ohiohouse.gov/members/sean-hutson
+other_names:
+- name: Hutson, S.
+- name: S. Hutson
+- name: S.M. Hutson
+sources:
+- url: https://ballotpedia.org/Sean_Hutson
+- url: https://ohiohouse.gov/members/sean-hutson
+- url: https://ohiohouse.gov/members/sean-hutson/news/sean-hutson-appointed-as-state-representative-for-the-66th-house-district-148966
+- url: https://www.linkedin.com/in/seanmhutson

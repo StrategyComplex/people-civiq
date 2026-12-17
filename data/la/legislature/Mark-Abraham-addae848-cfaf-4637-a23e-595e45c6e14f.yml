@@ -5,7 +5,6 @@ family_name: Abraham
 birth_date: 1953-11-11
 gender: Male
 email: abrahamm@legis.la.gov
-image: https://senate.la.gov/SenatorPics/Sen25.jpg
 party:
 - name: Republican
 roles:
@@ -13,11 +12,6 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:la/government
   district: '25'
-- end_date: 2020-01-13
-  type: upper
-  jurisdiction: ocd-jurisdiction/country:us/state:la/government
-  district: '25'
-  start_date: 2020-01-13
 - end_date: 2020-01-13
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:la/government

@@ -9,8 +9,8 @@ image: https://unitedstates.github.io/images/congress/450x550/F000472.jpg
 party:
 - name: Republican
 roles:
-- start_date: 2023-01-03
-  end_date: 2030-01-01
+- start_date: 2025-01-03
+  end_date: 2027-01-03
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/government
   district: FL-18
@@ -28,6 +28,7 @@ offices:
 - classification: capitol
   address: 2301 Rayburn House Office Building, Washington, DC 20515
   voice: 202-225-1252
+  fax: 202-226-0585
 - classification: district
   address: 1069 U.S. 27 North Room 116, Lake Placid, FL 33852
   voice: 863-644-8215

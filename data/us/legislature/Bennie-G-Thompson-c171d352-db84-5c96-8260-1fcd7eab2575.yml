@@ -9,8 +9,8 @@ image: https://unitedstates.github.io/images/congress/450x550/T000193.jpg
 party:
 - name: Democratic
 roles:
-- start_date: 1993-04-13
-  end_date: 2030-12-31
+- start_date: 2025-01-03
+  end_date: 2027-01-03
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/government
   district: MS-2
@@ -118,7 +118,7 @@ offices:
   voice: 662-741-9003
   fax: 662-741-9002
 - classification: district-mail
-  address: 107 W. Madison St. P.O. Box 610, Bolton, MS 39041
+  address: P.O. Box 610 107 W. Madison St., Bolton, MS 39041
   voice: 601-866-9003
   fax: 601-866-9036
 links:

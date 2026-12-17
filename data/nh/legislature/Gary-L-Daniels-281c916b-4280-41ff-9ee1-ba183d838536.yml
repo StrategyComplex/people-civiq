@@ -5,7 +5,6 @@ family_name: Daniels
 birth_date: 1954-05-16
 gender: Male
 email: gary.daniels@gc.nh.gov
-image: http://www.livefreeordiealliance.org/Portals/0/images_candidates/GDanielsHH40.jpg
 party:
 - name: Republican
 roles:
@@ -52,8 +51,6 @@ other_identifiers:
 - scheme: legacy_openstates
   identifier: NHL001300
 - scheme: legacy_openstates
-  identifier: ocd-person/4c8ac73e-dca4-48ca-b50c-25d0d41425bc
-- scheme: openstates
   identifier: ocd-person/4c8ac73e-dca4-48ca-b50c-25d0d41425bc
 sources:
 - url: https://ballotpedia.org/Gary_Daniels

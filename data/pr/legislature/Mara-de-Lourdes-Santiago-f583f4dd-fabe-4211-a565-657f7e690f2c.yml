@@ -5,6 +5,7 @@ family_name: "Santiago Negr\xF3n"
 birth_date: 1968-11-13
 gender: Female
 email: mlsantiago@senado.pr.gov
+image: https://senado.pr.gov/images/senadores/Mara-De-L.-Santiago-Negrn.jpg
 party:
 - name: "Partido Independentista Puertorrique\xF1o"
 roles:
@@ -27,7 +28,6 @@ offices:
   address: Senado, El Capitolio P.O. Box 9023431, San Juan, PR 00902
   voice: 787-724-2030
 links:
-- url: https://senado.pr.gov/senators/hon-mar%C3%ADa-de-l-santiago-negr%C3%B3n
 - url: https://www.senado.pr.gov/hon-maria-de-l-santiago-negron
 other_names:
 - name: M. Santiago

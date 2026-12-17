@@ -4,7 +4,6 @@ given_name: V.L.
 family_name: Coffin
 gender: Male
 email: vlcoffin@leg.state.vt.us
-image: https://www.vnews.com/attachments/46/46923146.jpg
 party:
 - name: Republican
 roles:
@@ -22,6 +21,7 @@ other_names:
 - name: Coffin, V.
 - name: V. Coffin
 - name: V.L. Coffin
+- name: VL Coffin
 - name: Voranus Coffin IV
 sources:
 - url: https://ballotpedia.org/VL_Coffin

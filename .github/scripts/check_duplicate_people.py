@@ -1,4 +1,15 @@
 #!/usr/bin/env python3
+"""Fail on duplicate person IDs, and warn on duplicate names, within one state.
+
+Two people can share a name, so a given_name/family_name match is only a review
+warning. An ID shared by two files is always an error.
+
+Scoped for CI: only groups containing a changed file are reported. Given a base
+revision, a name group whose every member already carried those names there is
+pre-existing history and is counted instead of listed. Duplicate IDs fail even
+when they predate the change.
+"""
+
 from __future__ import annotations
 
 import argparse
@@ -7,6 +18,7 @@ from collections import defaultdict
 from pathlib import Path
 
 import yaml
+from _git_base import read_at_base
 
 _PERSON_DIRS = ("executive", "legislature", "municipalities", "retired")
 _PERSON_PATH_DEPTH = 3
@@ -116,6 +128,41 @@ def report_id_duplicates(
     return found_duplicates
 
 
+def name_at_base(base_ref: str, path: Path) -> tuple[str, str] | None:
+    """Return (given_name, family_name) for path at base_ref, or None if absent.
+
+    Renames are followed, so a person moved from `legislature/` to `retired/` is
+    still recognised as the same pre-existing record. None also covers an
+    unparseable base revision: the group is then treated as new and reported,
+    rather than silently dropped.
+    """
+    # Groups hold resolved paths; git needs them relative to the repository root.
+    if path.is_relative_to(Path.cwd()):
+        path = path.relative_to(Path.cwd())
+    content = read_at_base(base_ref, path)
+    if content is None:
+        return None
+    try:
+        record = yaml.safe_load(content) or {}
+    except yaml.YAMLError:
+        return None
+    return normalize(record.get("given_name")), normalize(record.get("family_name"))
+
+
+def group_predates_change(
+    base_ref: str, names: tuple[str, str], paths: list[Path]
+) -> bool:
+    """True if this duplicate group already existed at base_ref.
+
+    A group exists at base when every member file was already there under these
+    same names: that is enough to conclude the duplicate is pre-existing, and it
+    reads only the group's own files rather than the whole state at base. A file
+    the change adds, or renames onto a name that collides, has no such base entry
+    and makes the group new.
+    """
+    return all(name_at_base(base_ref, path) == names for path in paths)
+
+
 def changed_person_files(
     data_dir: Path, changed_files: list[str]
 ) -> dict[str, set[Path]]:
@@ -128,6 +175,27 @@ def changed_person_files(
             continue
         changed_by_state[state].add(path)
     return changed_by_state
+
+
+def split_preexisting_names(
+    base_ref: str | None,
+    duplicates: dict[tuple[str, str], list[Path]],
+    changed_paths: set[Path],
+) -> tuple[dict[tuple[str, str], list[Path]], int]:
+    """Return the changed name groups new since base_ref, and count the others."""
+    touched = {
+        names: paths
+        for names, paths in duplicates.items()
+        if changed_paths.intersection(paths)
+    }
+    if not base_ref:
+        return touched, 0
+    new = {
+        names: paths
+        for names, paths in touched.items()
+        if not group_predates_change(base_ref, names, paths)
+    }
+    return new, len(touched) - len(new)
 
 
 def main() -> int:
@@ -150,9 +218,18 @@ def main() -> int:
             "changed person files"
         ),
     )
+    parser.add_argument(
+        "--base-ref",
+        help=(
+            "git ref the change is based on. Duplicate name groups that already "
+            "exist at this ref are counted instead of listed. Duplicate IDs "
+            "always fail."
+        ),
+    )
     args = parser.parse_args()
 
     found_duplicate_ids = False
+    preexisting = 0
     changed_by_state = changed_person_files(args.data_dir, args.changed_files or [])
 
     if args.changed_files is not None:
@@ -164,6 +241,10 @@ def main() -> int:
         # touches one of them.
         for state, changed_paths in sorted(changed_by_state.items()):
             name_duplicates, id_duplicates = duplicate_groups(args.data_dir, state)
+            name_duplicates, inherited = split_preexisting_names(
+                args.base_ref, name_duplicates, changed_paths
+            )
+            preexisting += inherited
             report_name_duplicates(state, name_duplicates, changed_paths)
             found_duplicate_ids |= report_id_duplicates(
                 state, id_duplicates, changed_paths
@@ -176,6 +257,12 @@ def main() -> int:
             name_duplicates, id_duplicates = duplicate_groups(args.data_dir, state)
             report_name_duplicates(state, name_duplicates, None)
             found_duplicate_ids |= report_id_duplicates(state, id_duplicates, None)
+
+    if preexisting:
+        print(
+            f"note: {preexisting} duplicate name group(s) touched by this change "
+            f"already exist at {args.base_ref}."
+        )
 
     if found_duplicate_ids:
         print(

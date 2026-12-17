@@ -16,10 +16,6 @@ roles:
   end_date: 2023-01-03
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:vt/government
-  district: Chittenden-12
-- end_date: 2023-01-04
-  type: lower
-  jurisdiction: ocd-jurisdiction/country:us/state:vt/government
   district: Chittenden-7-1
 offices:
 - classification: capitol
@@ -30,8 +26,6 @@ offices:
   voice: 802-863-3086
 links:
 - url: https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-12.pdf
-  note: district map
-- url: https://legislature.vermont.gov/Documents/SmallMaps/CHI-7-1.pdf
   note: district map
 - url: https://legislature.vermont.gov/people/single/2020/24010
 - url: https://legislature.vermont.gov/people/single/2022/24010

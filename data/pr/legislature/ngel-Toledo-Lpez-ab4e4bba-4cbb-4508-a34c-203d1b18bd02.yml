@@ -4,6 +4,7 @@ given_name: "\xC1ngel"
 family_name: "Toledo L\xF3pez"
 gender: Male
 email: atoledo@senado.pr.gov
+image: https://senado.pr.gov/images/senadores/PHOTO-2026-08-15-14-06-51.jpg
 party:
 - name: Partido Nuevo Progresista
 roles:
@@ -17,7 +18,6 @@ offices:
   voice: 787-724-2030
 links:
 - url: https://www.senado.pr.gov/%C3%A1ngel-toledo-l%C3%B3pez
-- url: https://www.senado.pr.gov/senators/%C3%A1ngel-toledo-l%C3%B3pez
 other_names:
 - name: "A.A. Toledo L\xF3pez"
 - name: "Toledo L\xF3pez, \xC1."

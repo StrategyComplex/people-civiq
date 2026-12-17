@@ -12,22 +12,21 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:vt/government
   district: Chittenden-16
-- start_date: 2012-02-08
+- start_date: 2013-01-09
   end_date: 2023-01-03
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:vt/government
-  district: Chittenden-16
-- end_date: 2023-01-04
+  district: Chittenden-6-3
+- start_date: 2012-02-08
+  end_date: 2013-01-08
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:vt/government
-  district: Chittenden-6-3
+  district: Chittenden-3-3
 offices:
 - classification: capitol
   address: Vermont State House 115 State St., Montpelier, VT 05633
   voice: 802-828-2228
 links:
-- url: https://legislature.vermont.gov/Documents/SmallMaps/CHI-6-3.pdf
-  note: district map
 - url: https://legislature.vermont.gov/people/single/2020/19342
 - url: https://legislature.vermont.gov/people/single/2022/19342
   note: homepage

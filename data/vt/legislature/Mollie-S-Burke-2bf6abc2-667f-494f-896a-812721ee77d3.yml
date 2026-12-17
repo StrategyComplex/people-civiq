@@ -17,11 +17,6 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:vt/government
   district: Windham-8
-- end_date: 2022-09-05
-  type: lower
-  jurisdiction: ocd-jurisdiction/country:us/state:vt/government
-  district: Windham-8
-  start_date: 2023-01-04
 - end_date: 2023-01-04
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:vt/government
@@ -35,8 +30,6 @@ offices:
   voice: 802-257-4844
 links:
 - url: https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Windham-8.pdf
-  note: district map
-- url: https://legislature.vermont.gov/Documents/SmallMaps/WDH-2-2.pdf
   note: district map
 - url: https://legislature.vermont.gov/people/single/2022/14690
   note: homepage

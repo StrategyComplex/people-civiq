@@ -17,10 +17,6 @@ roles:
   end_date: 2023-01-03
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:vt/government
-  district: Chittenden-14
-- end_date: 2023-01-04
-  type: lower
-  jurisdiction: ocd-jurisdiction/country:us/state:vt/government
   district: Chittenden-6-6
 offices:
 - classification: capitol
@@ -30,8 +26,6 @@ offices:
   address: 208 State St., Montpelier, VT
 links:
 - url: https://legislature.vermont.gov/Documents/SmallMaps/2022/House/Chittenden-14.pdf
-  note: district map
-- url: https://legislature.vermont.gov/Documents/SmallMaps/CHI-6-6.pdf
   note: district map
 - url: https://legislature.vermont.gov/people/single/2020/20377
 - url: https://legislature.vermont.gov/people/single/2022/20377

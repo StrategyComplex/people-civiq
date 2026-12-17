@@ -5,6 +5,7 @@ family_name: Bumgardner
 birth_date: 1994-07-05
 gender: Male
 email: aundre.bumgardner@cga.ct.gov
+image: https://www.cga.ct.gov/legpics/041.png
 party:
 - name: Democratic/Working Families
 roles:
@@ -22,7 +23,6 @@ offices:
   address: Room 1001, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106
   voice: 860-240-8585
 links:
-- url: https://repbumgardner.com
 - url: https://www.housedems.ct.gov/Bumgardner
 other_names:
 - name: A. Bumgardner

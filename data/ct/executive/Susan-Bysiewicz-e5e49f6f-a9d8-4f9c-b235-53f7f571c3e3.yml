@@ -7,14 +7,20 @@ party:
 - name: Democratic
 roles:
 - start_date: '2019-01-09'
+  end_date: '2023-01-04'
+  type: lt_governor
+  jurisdiction: ocd-jurisdiction/country:us/state:ct/government
+- start_date: '2023-01-04'
   end_date: '2027-01-06'
   type: lt_governor
   jurisdiction: ocd-jurisdiction/country:us/state:ct/government
 offices:
 - classification: capitol
   address: State Capitol, 210 Capitol Avenue, Room 304; Hartford, CT 06106
+  voice: 860-524-7384
 links:
 - url: https://portal.ct.gov/lt-governor
 sources:
 - url: https://portal.ct.gov/lt-governor
 - url: https://ballotpedia.org/Susan_Bysiewicz
+- url: https://portal.ct.gov/lt-governor/contact-the-lt-governor

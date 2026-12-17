@@ -13,11 +13,6 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:vt/government
   district: Orleans-Lamoille
-- end_date: 2023-01-03
-  type: lower
-  jurisdiction: ocd-jurisdiction/country:us/state:vt/government
-  district: Orleans-Lamoille
-  start_date: 2023-01-04
 - end_date: 2023-01-04
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:vt/government
@@ -30,8 +25,6 @@ offices:
   address: 106 Private Pond Road, Newport, VT 05855
   voice: 802-334-6302
 links:
-- url: https://legislature.vermont.gov/Documents/SmallMaps/ORL-2.pdf
-  note: district map
 - url: https://legislature.vermont.gov/people/single/2020/14568
 - url: https://legislature.vermont.gov/people/single/2022/14568
   note: homepage

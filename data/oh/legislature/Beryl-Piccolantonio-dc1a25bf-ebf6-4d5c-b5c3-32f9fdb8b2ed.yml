@@ -4,6 +4,7 @@ given_name: Beryl
 family_name: Piccolantonio
 gender: Female
 email: rep04@ohiohouse.gov
+image: https://www.legislature.ohio.gov/assets/people/beryl-brown-piccolantonio/headshots/thumbnails/medium/beryl-piccolantonio-march-2025-headshot_medium.jpg
 party:
 - name: Democratic
 roles:
@@ -17,6 +18,7 @@ offices:
   voice: 614-466-4847
   fax: 614-719-6958
 links:
+- url: https://ohiohouse.gov/members/beryl-brown-piccolantonio
 - url: https://ohiohouse.gov/members/beryl-piccolantonio
 other_names:
 - name: B. Piccolantonio
@@ -24,5 +26,6 @@ other_names:
 - name: Piccolantonio, B.
 sources:
 - url: https://ballotpedia.org/Beryl_Brown_Piccolantonio
+- url: https://ohiohouse.gov/members/beryl-brown-piccolantonio
 - url: https://ohiohouse.gov/members/beryl-piccolantonio
 - url: https://www.linkedin.com/in/berylpiccolantonio

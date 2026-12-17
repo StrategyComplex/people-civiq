@@ -9,8 +9,8 @@ image: https://unitedstates.github.io/images/congress/450x550/N000188.jpg
 party:
 - name: Democratic
 roles:
-- start_date: 2014-11-12
-  end_date: 2030-01-01
+- start_date: 2025-01-03
+  end_date: 2027-01-03
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/government
   district: NJ-1
@@ -54,7 +54,7 @@ offices:
   voice: 856-427-7000
   fax: 856-427-7000
 - classification: district
-  address: 200 Federal St. 5th Floor, Camden, NJ 08103
+  address: 200 Federal St. Fifth Floor, Camden, NJ 08103
   voice: 856-427-7000
   fax: 856-427-7000
 links:

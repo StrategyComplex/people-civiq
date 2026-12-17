@@ -4,6 +4,7 @@ given_name: Mary Elizabeth
 family_name: Coleman
 gender: Female
 email: maryelizabeth.coleman@senate.mo.gov
+image: https://www.senate.mo.gov/WebPhotos/SenatorPortraits/coleman22.jpg
 party:
 - name: Republican
 roles:
@@ -16,7 +17,6 @@ offices:
   address: Room 331A, 201 W. Capitol Ave., Jefferson City, MO 65101
   voice: 573-751-1492
 links:
-- url: https://www.senate.mo.gov/Senators/Member/22
 - url: https://www.senate.mo.gov/Senators/Member?id=272
 other_names:
 - name: Coleman, M.
